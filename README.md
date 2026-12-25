@@ -1,16 +1,22 @@
-## Hi there 👋
+# Good morning, I'm GrumpyPragmaticFrigatebird ☕
 
-<!--
-**GrumpyPragmaticFrigatebird/GrumpyPragmaticFrigatebird** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker. Probably reading docs.
 
-Here are some ideas to get you started:
+I'm a indie hacker. Stay curious.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Speaks Portuguese, Greek & a bit of Dutch
+
+## When I'm not coding
+
+- Enjoys origami
+- Collecting hobbies faster than time
+
+## Daily drivers
+
+- R, TypeScript, JavaScript & React, TypeScript, React & Node.js, Zig, Lua
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
